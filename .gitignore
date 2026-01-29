@@ -1,0 +1,24 @@
+# Archivos de configuración sensible
+.env
+
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Archivos de caché de Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de Datos local (SQLite) - Por si acaso la usas
+*.sqlite3
+
+# Archivos de VS Code u otros editores
+.vscode/
+.idea/
+*.swp
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
